@@ -6,7 +6,7 @@ Claude Code 学習用アプリ
 
 # 開発環境
 - Rails 8.1.4
-- Ruby 4.0.1
+- Ruby 4.0.10
 - MySQL
 - フロントエンド: Hotwire（Turbo / Stimulus）+ Importmap + Propshaft
 - バックグラウンド処理など: Solid Queue / Solid Cache / Solid Cable
